@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro Pet Found</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #fff5e6, #ffe0b2);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .registro-box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      width: 400px;
+      max-width: 90%;
+      text-align: center;
+    }
+
+    .registro-box img {
+      width: 90px;
+      margin-bottom: 15px;
+    }
+
+    .registro-box h2 {
+      color: #ef6c00;
+      margin-bottom: 20px;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    .input-group label {
+      display: block;
+      margin-bottom: 5px;
+      color: #444;
+      font-weight: bold;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #ffa726;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    .btn-registrar {
+      background-color: #ef6c00;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background 0.3s ease;
+    }
+
+    .btn-registrar:hover {
+      background-color: #d84315;
+    }
+
+    .footer {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="registro-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Icono Mascota">
+    <h2>Registro en Pet Found</h2>
+    <form>
+      <div class="input-group">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+      </div>
+      <div class="input-group">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" placeholder="correo@ejemplo.com" required>
+      </div>
+      <div class="input-group">
+        <label for="usuario">Nombre de usuario</label>
+        <input type="text" id="usuario" placeholder="Crea un usuario" required>
+      </div>
+      <div class="input-group">
+        <label for="clave">Contraseña</label>
+        <input type="password" id="clave" placeholder="Crea una contraseña" required>
+      </div>
+      <button type="submit" class="btn-registrar">Registrarse</button>
+    </form>
+    <div class="footer">
+      🐾 Gracias por confiar en Pet Found - Amor por las mascotas
+    </div>
+  </div>
+</body>
+</html>

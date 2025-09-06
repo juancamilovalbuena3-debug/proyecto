@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contáctanos - Pet Found</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #fff5e6, #ffe0b2);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .formulario {
+      background-color: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      width: 400px;
+      max-width: 90%;
+      text-align: center;
+    }
+
+    .formulario img {
+      width: 80px;
+      margin-bottom: 10px;
+    }
+
+    .formulario h2 {
+      color: #ef6c00;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #ffa726;
+      border-radius: 10px;
+      margin-top: 5px;
+      font-size: 14px;
+    }
+
+    button {
+      background-color: #ef6c00;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #d84315;
+    }
+
+    .mensaje-enviado {
+      text-align: center;
+      color: green;
+      font-weight: bold;
+      margin-top: 15px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="formulario">
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Icono Mascota">
+    <h2>Contáctanos</h2>
+    <form id="formulario-contacto">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo Electrónico</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+      <button type="submit">Enviar Mensaje</button>
+      <div class="mensaje-enviado" id="mensaje-exito">¡Gracias por tu mensaje! 🐾</div>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('formulario-contacto').addEventListener('submit', function(event) {
+      event.preventDefault();
+      document.getElementById('mensaje-exito').style.display = 'block';
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
